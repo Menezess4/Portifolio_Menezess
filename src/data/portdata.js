@@ -64,14 +64,30 @@ export const portifolioConteudo = {
         caseStudyCta: "Ver Estudo de Caso ↗",
         items: [
             {
-                id: "stockup",
+                id: "StockUp",
                 index: "01",
                 title: "StockUp — Sistema de Controle de Estoque",
+                summary: "Aplicação web para gerenciamento de estoque, permitindo cadastro de produtos, controle de entradas e saídas, e geração de relatórios.",
+                category: "web",
+                categoryLabel: "Web",
+                stack: ["HTML", "CSS/TAILWIND", "JavaScript", "Firebase"],
+                year: "2026",
+                repoUrl: "https://github.com/CrisStacksXp/StockUp-ProaSP15-2026-2Semestre"
+
+
+            },
+            {
+                id: "FinAI",
+                index: "02",
+                title: "FinAI - Chatbot Financeiro com Inteligencia Artificial",
                 category: "web",
                 categoryLabel: "Web",
                 year: "2026",
-
-
+            },
+            {
+                id: "BSrouter",
+                index: "03",
+                title: "BSrouter"
             }
         ],
     }

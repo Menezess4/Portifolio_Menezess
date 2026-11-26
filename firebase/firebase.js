@@ -3,7 +3,7 @@ import { getFirestore} from "firebase/firestore";
 import { getAnalytics } from "firebase/analytics";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDvNsWsyEoaJOXpy5WhRzF9oz2Y2l7NmE8",
+  apiKey: "",
   authDomain: "portifolio-95eec.firebaseapp.com",
   projectId: "portifolio-95eec",
   storageBucket: "portifolio-95eec.firebasestorage.app",
